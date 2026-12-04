@@ -1,6 +1,6 @@
 {% set name = "zasper" %}
-{% set version = "2.3.0" %}
-{% set tag = "v2.3.0" %}
+{% set version = "2.3.1" %}
+{% set tag = "v2.3.1" %}
 
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/zasper-io/zasper/archive/refs/tags/{{ tag }}.tar.gz
-  sha256: b5fffaa512544ac6a063fddfdcfbf9c45f0a1c17b45f308943d889508d704de8
+  sha256: 0f26c1eabb955f104bc6658f82cbf04a6c480017b558638ed42e9286c9c506e7
 
 
 build:
